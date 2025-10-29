@@ -1,0 +1,11 @@
+{
+  "name": "simple-jenkins-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jest",
+    "start": "node -e \"console.log('Server would start here')\""
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
